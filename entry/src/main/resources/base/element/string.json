@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "像素画创作与作品管理模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "像素工坊主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "像素工坊"
+    }
+  ]
+}
